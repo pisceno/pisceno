@@ -1,9 +1,8 @@
                                                             ## Hi there 👋 I´m Jorge Pérez
                                                                    System Engineer
-                                                                   ### Contacto
 ### Contacto
 
-                                                     [www.linkedin.com/in/pisceno/](https://www.linkedin.com/in/pisceno/)
+[www.linkedin.com/in/pisceno/](https://www.linkedin.com)
 
 ---
 
