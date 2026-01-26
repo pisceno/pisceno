@@ -1,7 +1,14 @@
  ## Hi there 👋 I´m Jorge Pérez
 System Engineer
-<a href="https://www.linkedin.com/in/pisceno/" target="_blank" style="background-color: #0077B5; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block;">LINKEDIN</a>
-
+<p align="center">
+  <a href="https://www.linkedin.com" target="_blank" style="background-color: #0077B5; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-flex; align-items: center;">
+    <!-- Icono de LinkedIn (SVG) -->
+    <svg xmlns="http://www.w3.org" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" style="margin-right: 8px;">
+      <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248s.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.836 1.292-.836.953 0 1.338.767 1.338 1.8V13.39h2.397V9.3c0-.627.011-1.25.21-.57.19-.516.81-.836 1.48-.836 1.016 0 1.45.867 1.45 2.006V13.39h2.398V9.2c0-1.366-.27-2.731-2.13-2.731-1.41 0-1.97.905-2.27 1.459h.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h-2.4z""")/>>
+    </svg>
+    LINKEDIN
+  </a>
+</p>
 ---
 
 ### Acerca de mí y mis habilidades principales
