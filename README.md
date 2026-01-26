@@ -1,11 +1,11 @@
  ## Hi there 👋 I´m Jorge Pérez
 System Engineer
+---
 <p align="center">
   <a href="https://www.linkedin.com/in/pisceno/" target="_blank">
     <img src="https://img.shields.io">
   </a>
 </p>
-
 ---
 *   I'm a **System Engineer** with expertise in **containers**, specializing in designing, deploying, and managing containerized applications using technologies like **Docker**, **Kubernetes**, **Podman**, and **OpenShift**. My focus is on automating infrastructure, optimizing performance, ensuring high availability, and maintaining security within hybrid or cloud-native environments (**AWS**, **Azure**, **GCP**), often utilizing **IaC** tools such as **Terraform** and **Ansible**.
 *   I'm currently a candidate for a master's degree in **AI**, and over the last 2 years, I've been involved in **OpenShift Architect Design** for financial enterprises.
