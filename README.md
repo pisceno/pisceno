@@ -1,6 +1,6 @@
  ## Hi there 👋 I´m Jorge Pérez
-## System Engineer
-## [www.linkedin.com/in/pisceno/](https://www.linkedin.com)
+System Engineer
+<a href="https://www.linkedin.com/in/pisceno/" target="_blank" style="background-color: #0077B5; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block;">LINKEDIN</a>
 
 ---
 
