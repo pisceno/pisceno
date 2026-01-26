@@ -1,8 +1,8 @@
  ## Hi there 👋 I´m Jorge Pérez
 System Engineer
 <p align="center">
-  <a href="https://www.linkedin.com" target="_blank">
-    <img src="https://img.shields.io""")/>>
+  <a href="https://www.linkedin.com/in/pisceno/" target="_blank">
+    <img src="https://img.shields.io">
   </a>
 </p>
 
